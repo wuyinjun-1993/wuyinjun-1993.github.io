@@ -5,10 +5,21 @@ permalink: /publications/
 author_profile: true
 ---
 
+2027
+===
+<li><b>SQLGovernor: An LLM-Powered Framework for SQL Lifecycle Governance</b><br>
+Jie Jiang, Siqi Shen, Haining Xie, Ziwei Wang, Defeng Xie, Chunyou Li, Yang Li, Yu Shen, <b>Yinjun Wu</b>, Wentao Zhang, Bin Cui§ and Peng Chen
+VLDB 2027 </li>
+
 2026
 ===
 
 ---
+<li><b>CausalDX: Diagnosing Long-Tail and Cascading Cloud Incidents with LLM-Guided Causal Reasoning</b><br/>
+Zhuo Chang,<b>Yinjun Wu</b>,Haozhe Feng,Yang Li,Yide Fang,Liangzu Liu,Zhenglong Jin,Danqing Huang,Xiaofeng Yang,Peng Chen,Bin Cui <br/>
+TKDE 2026 </li>
+
+
 <li><b>REGATE: Confidence-Calibrated Integration of Temporally-Aligned Exogenous Texts for Dynamic Graphs</b><br/>
 Liangzu Liu, Mengzhe Ruan, <b>Yinjun Wu</b>, Yang Liu, Guanjun Wang <br/>
 Neurips 2026 </li>
@@ -41,7 +52,7 @@ ICDE 2026</li>
 
 <li><b>OpDiag: Unveiling Database Performance Anomalies through Query Operator Attribution</b><br/>
 Shiyue Huang, Ziwei Wang, <b>Yinjun Wu</b>, Yaofeng Tu, Jiankai Wang, Bin Cui<br/>
-IEEE Transactions on Knowledge and Data Engineering (TKDE) 2025</li>
+TKDE 2025</li>
 
 <li><b>POQD: Performance-Oriented Query Decomposer for Multi-vector retrieval</b><br/>
 Yaoyang Liu, Junlin Li, <b>Yinjun Wu</b>, Zhen Chen<br/>

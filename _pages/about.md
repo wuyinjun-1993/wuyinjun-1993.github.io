@@ -19,7 +19,12 @@ Hi, welcome to my webpage! I am currently an Assistant Professor at the [School 
 
 News
 ======
+
+<li><b> Oct. 2026 </b> One paper is accepted by VLDB 2027! </li>
+
 <li><b> Sep. 2026 </b> One paper is accepted by Neurips 2026! </li>
+
+<li><b> Aug. 2026 </b> One paper is accepted by TKDE 2026! </li>
 
 <li><b> May. 2026 </b> One paper is accepted by ICML 2026! Congrats to my PhD student Ali Noshad and my student intern Zishan Zheng</li>
 

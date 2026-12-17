@@ -17,6 +17,8 @@ ICLR 2027
 Jie Jiang, Siqi Shen, Haining Xie, Ziwei Wang, Defeng Xie, Chunyou Li, Yang Li, Yu Shen, <b>Yinjun Wu</b>, Wentao Zhang, Bin Cui§ and Peng Chen
 VLDB 2027 </li>
 
+---
+
 2026
 ===
 

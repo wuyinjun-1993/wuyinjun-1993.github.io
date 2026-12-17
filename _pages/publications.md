@@ -8,7 +8,7 @@ author_profile: true
 2027
 ===
 
-<li><b>BELT : BEhavior-Aligned Low-Rank KV Cache Compression with Learned Top-k Rank Allocation</b>
+<li><b>BELT : BEhavior-Aligned Low-Rank KV Cache Compression with Learned Top-k Rank Allocation</b><br>
 Yaoyang Liu, Shuwei Shen, Jincheng Tang, Jinguang Liu, Jinbao Xue, Hailong Yang, Ke Zhang, <b>Yinjun Wu</b> <br/>
 ICLR 2027
 </li>

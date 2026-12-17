@@ -9,12 +9,12 @@ author_profile: true
 ===
 
 <li><b>BELT : BEhavior-Aligned Low-Rank KV Cache Compression with Learned Top-k Rank Allocation</b>
-Yaoyang Liu, Shuwei Shen, Jincheng Tang, Jinguang Liu, Jinbao Xue, Hailong Yang, Ke Zhang, <b>Yinjun Wu</b>
+Yaoyang Liu, Shuwei Shen, Jincheng Tang, Jinguang Liu, Jinbao Xue, Hailong Yang, Ke Zhang, <b>Yinjun Wu</b> <br/>
 ICLR 2027
 </li>
 
 <li><b>SQLGovernor: An LLM-Powered Framework for SQL Lifecycle Governance</b><br>
-Jie Jiang, Siqi Shen, Haining Xie, Ziwei Wang, Defeng Xie, Chunyou Li, Yang Li, Yu Shen, <b>Yinjun Wu</b>, Wentao Zhang, Bin Cui§ and Peng Chen
+Jie Jiang, Siqi Shen, Haining Xie, Ziwei Wang, Defeng Xie, Chunyou Li, Yang Li, Yu Shen, <b>Yinjun Wu</b>, Wentao Zhang, Bin Cui§ and Peng Chen <br/>
 VLDB 2027 </li>
 
 ---
